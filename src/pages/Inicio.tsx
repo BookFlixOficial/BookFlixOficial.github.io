@@ -250,7 +250,7 @@ export default function Home() {
               <strong className="text-white">Bot no Telegram</strong>!
             </p>
             <a
-              href="https://t.me/BookFlixOficial"
+              href="https://t.me/BookFlixOficialBot"
               target="_blank"
               rel="noopener noreferrer"
               className="shrink-0 inline-flex items-center gap-2 bg-[#29abe0] hover:bg-[#2295c4] text-white font-bold text-sm px-6 py-3 rounded-xl transition-all shadow-lg shadow-[#29abe0]/20"
