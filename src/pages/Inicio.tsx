@@ -169,8 +169,8 @@ export default function Home() {
             </div>
 
             <h1 className="text-3xl md:text-5xl font-black tracking-tight leading-tight">
-              Feliz Natal e um Próspero{" "}
-              <span className="text-[#E50914]">Ano Novo!</span> 🎄✨
+              🎄 Feliz Natal e um Próspero{" "}
+              <span className="text-[#E50914]">Ano Novo!</span> 🎆
             </h1>
 
             <p className="text-gray-300 text-base md:text-lg leading-relaxed">
